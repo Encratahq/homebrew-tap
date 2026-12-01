@@ -5,21 +5,21 @@
 class Encrata < Formula
   desc "Intelligence lookups from your terminal — email, phone, IP, domain, and OSINT"
   homepage "https://encrata.com"
-  version "0.15.0"
+  version "0.16.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Encratahq/encrata-cli/releases/download/v0.15.0/encrata_0.15.0_darwin_amd64.tar.gz"
-      sha256 "c1c7c9bbf3490b3022a168cf4cb3f6a0e45bc2e22f059194285582cd33815c21"
+      url "https://github.com/Encratahq/encrata-cli/releases/download/v0.16.0/encrata_0.16.0_darwin_amd64.tar.gz"
+      sha256 "fde5049f5f9ce5159380f89543c1e9e6be60c3bc6f7c8cd3b9a645ce50963f2f"
 
       define_method(:install) do
         bin.install "encrata"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Encratahq/encrata-cli/releases/download/v0.15.0/encrata_0.15.0_darwin_arm64.tar.gz"
-      sha256 "981109358ba4e1533b1c22c301e974e9b0cd7af180f0d9adf663afbd8d6546b1"
+      url "https://github.com/Encratahq/encrata-cli/releases/download/v0.16.0/encrata_0.16.0_darwin_arm64.tar.gz"
+      sha256 "776b0a34cd1933443cf0ee194bffa52286da19d38c8982765773362a82c4458a"
 
       define_method(:install) do
         bin.install "encrata"
@@ -29,15 +29,15 @@ class Encrata < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Encratahq/encrata-cli/releases/download/v0.15.0/encrata_0.15.0_linux_amd64.tar.gz"
-      sha256 "030da79c4e3f19b5369d9fecf16949ba9e382b320343210698c6bc467b4be9b6"
+      url "https://github.com/Encratahq/encrata-cli/releases/download/v0.16.0/encrata_0.16.0_linux_amd64.tar.gz"
+      sha256 "7d8acb63a0f8b8ae2b16073dcde7798de733e5daa0b40156cccec75518fdc583"
       define_method(:install) do
         bin.install "encrata"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Encratahq/encrata-cli/releases/download/v0.15.0/encrata_0.15.0_linux_arm64.tar.gz"
-      sha256 "27335c56cf0527120ce17344ae5cca0d1026b517abb024f33aac68980c676030"
+      url "https://github.com/Encratahq/encrata-cli/releases/download/v0.16.0/encrata_0.16.0_linux_arm64.tar.gz"
+      sha256 "07aa0fcdefafe07d046443686f46a5e26f5a872ecff1271a506c0787538827e9"
       define_method(:install) do
         bin.install "encrata"
       end
